@@ -1,3 +1,5 @@
+> **Archived:** This repository is archived because it was a learning project.
+
 # Cruddyapp
 
 Test it out here: https://cruddyapp.web.app/
